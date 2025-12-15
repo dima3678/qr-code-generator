@@ -1,0 +1,57 @@
+body {
+    font-family: sans-serif;
+    background-color: #333;
+    /* Темний фон */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    /* Щоб padding не ламав ширину */
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.qr-box {
+    margin-top: 20px;
+}
+
+/* Картинка QR-коду */
+#qr-image {
+    max-width: 100%;
+    display: none;
+    /* Спочатку ховаємо, покажемо коли буде готово */
+    border: 1px solid #ddd;
+    padding: 5px;
+}
